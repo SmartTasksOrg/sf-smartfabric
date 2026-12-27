@@ -1,6 +1,6 @@
 {
   "name": "sf-smartfabric",
-  "version": "0.2.0",
+  "version": "0.5.2",
   "description": "Node.js port of the IAIso Fabric Protocol (IFP) reference — pressure engine, fleet aggregation, canonical-JSON wire format.",
   "type": "module",
   "exports": {

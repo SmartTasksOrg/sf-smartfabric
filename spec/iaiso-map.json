@@ -1,7 +1,7 @@
 {
   "tool": "SmartFabric",
   "package": "smartfabric",
-  "version": "0.5.0",
+  "version": "0.5.2",
   "protocol": "IAIso Fabric Protocol (IFP)",
   "iaiso_section": "§0 · Fabric (fleet containment)",
   "rule_prefix": "FAB-*",
