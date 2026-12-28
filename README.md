@@ -3,7 +3,7 @@
 **Carry containment pressure across the whole fleet, so a buildup on one hub escalates everywhere — not just where a flat dashboard happens to look.**
 
 ```
-pip install sf-smartfabric
+pip install sf-smartfabric        # one command · imports out of the box
 ```
 
 Keywords: multi-agent system containment · agent swarm safety · cascading failure · fleet observability · agent runaway detection · cross-node pressure · OWASP ASI07 inter-agent · ASI08 cascading failures · AI fleet governance.
@@ -80,7 +80,7 @@ Watch a flat average read "calm" while the centrality-weighted fleet pressure fl
 ## 🔬  Proof
 
 ```
- ✓ imports out of the box
+ ✓ pip install sf-smartfabric   imports out of the box
  ✓ same primitives everywhere   in-process SDK, Layer-0 governor, and fleet share one model
  ✓ signed, verifiable wire      CIR messages + conformance vectors → every node computes the same value
  ✓ symptom tests pass           real fleet_pressure() on the exact failures above
