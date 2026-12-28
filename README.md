@@ -80,7 +80,7 @@ Watch a flat average read "calm" while the centrality-weighted fleet pressure fl
 ## 🔬  Proof
 
 ```
- ✓ pip install sf-smartfabric   imports out of the box
+ ✓ pip install sf-smartfabric
  ✓ same primitives everywhere   in-process SDK, Layer-0 governor, and fleet share one model
  ✓ signed, verifiable wire      CIR messages + conformance vectors → every node computes the same value
  ✓ symptom tests pass           real fleet_pressure() on the exact failures above
