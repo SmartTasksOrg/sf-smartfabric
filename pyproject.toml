@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "sf-smartfabric"
-version = "0.5.1"
-description = "IAIso Fabric Protocol (IFP) — carry & enforce IAIso containment across a fleet of governed AI nodes."
+version = "0.5.2"
+description = "IAIso Fabric Protocol (IFP) â€” carry & enforce IAIso containment across a fleet of governed AI nodes."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { file = "LICENSE" }
