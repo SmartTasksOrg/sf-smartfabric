@@ -29,6 +29,8 @@ dependencies = [
 dev = ["pytest>=7", "pytest-cov", "ruff", "mypy"]
 
 [project.urls]
+Funding = "https://smarttasks.cloud/open-source"
+"HITL merch" = "https://smarttasks.cloud/shop"
 Homepage = "https://iaiso.org"
 Source = "https://github.com/SmartTasksOrg/sf-smartfabric"
 Issues = "https://github.com/SmartTasksOrg/sf-smartfabric/issues"
