@@ -12,6 +12,24 @@ Keywords: multi-agent system containment · agent swarm safety · cascading fail
 
 ---
 
+<!-- smarttasks-stackmap -->
+## ðŸ§± Where this fits in the stack
+
+Position of **sf-smartfabric** in the SmartTasks / IAIso dependency graph, derived from the repos' own manifests. Full map: [dependency & link matrix](https://github.com/SmartTasksOrg/IAISO/blob/main/IAIso/DEPENDENCY_MATRIX.md).
+
+**Supporting repos it depends on (upstream):** none declared â€” this repo stands alone at the base of its chain.
+
+**Dependent repos that build on it (downstream):** [IAISO](https://github.com/SmartTasksOrg/IAISO), [sf-smartagency](https://github.com/SmartTasksOrg/sf-smartagency)
+
+```mermaid
+flowchart TD
+  sf_smartfabric([sf-smartfabric]):::self
+  sf_smartfabric --> IAISO([IAISO])
+  sf_smartfabric --> sf_smartagency([sf-smartagency])
+  classDef self fill:#0b6,stroke:#073,color:#fff;
+```
+<!-- /smarttasks-stackmap -->
+
 ## 🔎 Symptoms you may be seeing
 
 - **Every node looked fine** on the dashboard, but **the fleet melted down**.
